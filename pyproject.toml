@@ -1,0 +1,24 @@
+[project]
+name = "dcm-to-gif"
+version = "0.1.0"
+description = "Convert DICOM series to WebM videos with multi-planar views"
+readme = "README.md"
+authors = [
+    { name = "Andrew Denta", email = "andrew.denta@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "pydicom>=2.4.0",
+    "pillow>=10.0.0",
+    "numpy>=1.24.0",
+    "opencv-python>=4.8.0",
+    "pylibjpeg>=2.0",
+    "pylibjpeg-libjpeg>=2.1",
+]
+
+[project.scripts]
+dcm-to-gif = "dcm_to_gif.converter:main"
+
+[build-system]
+requires = ["uv_build>=0.8.4,<0.9.0"]
+build-backend = "uv_build"
